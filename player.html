@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Player</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body style="background-color: lightslategray;">
+    <div class="nav" style="background-color: black; height: 50px; border-radius: 10px;">
+        <h1 style="color:thistle">👤 Profile</h1>
+        <ul class="a">
+            <li><a href="index.html" class="btn">Home</a></li>
+            <li><a href="artist.html" class="btn">Artist</a></li>
+            <li><a href="album.html" class="btn">Album</a></li>
+            <li><a href="player.html" class="btn">Player</a></li>
+        </ul>
+    </div>
+
+    <div class="player-container">
+        <h2 style="text-align: center;">Music Player</h2>
+        <img src="player_1.jpg" alt="Music Player Image" width="300" height="300" style="display: block; margin: 0 auto;">
+        <h3>Aalaporan Thamilan-from('Mersal')</h3>
+        <div class="audio-player">
+            <audio id="audio" controls>
+                <source src="sample.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <div class="controls">
+                <button id="prev">⏮</button>
+                <button id="play">▶</button>
+                <button id="pause">❚❚</button>
+                <button id="next">⏭</button>
+            </div>
+            <div class="volume">
+                <label for="volume">Volume:</label>
+                <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
